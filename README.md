@@ -235,3 +235,9 @@ Verifique a instalação do GHCup e se os diretórios das ferramentas estão con
 Desenvolvido como projeto em equipe, utilizando a linguagem Haskell.
 
 **Tecnologias:** Haskell, GHC, Cabal, Gloss, Gloss-Juicy e FreeGLUT.
+
+---
+
+## Autores
+
+**Desenvolvido por:** Alisson Vitor, Emmanuel Dias, Luis Filipe e Matheus Vinícius.
